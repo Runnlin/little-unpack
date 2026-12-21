@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+
+# Temporary visual verification outputs
+tools/grid_*.jpg
+tools/zoom_*.jpg
+tools/verify_*.jpg
+tools/verify_*.png
+tools/preview_*.jpg

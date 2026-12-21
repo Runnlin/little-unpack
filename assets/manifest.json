@@ -1,0 +1,254 @@
+{
+  "bg_bedroom": {
+    "file": "assets/bg/bg_bedroom.jpg",
+    "w": 720,
+    "h": 1280,
+    "kb": 149.1
+  },
+  "bg_living": {
+    "file": "assets/bg/bg_living.jpg",
+    "w": 720,
+    "h": 1280,
+    "kb": 135.5
+  },
+  "box_closed": {
+    "file": "assets/sprites/box_closed.png",
+    "w": 300,
+    "h": 277,
+    "kb": 123.8
+  },
+  "box_open": {
+    "file": "assets/sprites/box_open.png",
+    "w": 300,
+    "h": 256,
+    "kb": 112.2
+  },
+  "box_open_wide": {
+    "file": "assets/sprites/box_open_wide.png",
+    "w": 300,
+    "h": 219,
+    "kb": 96.0
+  },
+  "box_parcel": {
+    "file": "assets/sprites/box_parcel.png",
+    "w": 296,
+    "h": 280,
+    "kb": 116.2
+  },
+  "books_stack": {
+    "file": "assets/sprites/books_stack.png",
+    "w": 220,
+    "h": 166,
+    "kb": 66.2
+  },
+  "books_upright": {
+    "file": "assets/sprites/books_upright.png",
+    "w": 183,
+    "h": 220,
+    "kb": 62.2
+  },
+  "diary_open": {
+    "file": "assets/sprites/diary_open.png",
+    "w": 220,
+    "h": 172,
+    "kb": 59.3
+  },
+  "desk_lamp": {
+    "file": "assets/sprites/desk_lamp.png",
+    "w": 211,
+    "h": 220,
+    "kb": 44.8
+  },
+  "pencil_cup": {
+    "file": "assets/sprites/pencil_cup.png",
+    "w": 157,
+    "h": 220,
+    "kb": 54.4
+  },
+  "coffee_mug": {
+    "file": "assets/sprites/coffee_mug.png",
+    "w": 206,
+    "h": 181,
+    "kb": 49.6
+  },
+  "alarm_clock": {
+    "file": "assets/sprites/alarm_clock.png",
+    "w": 167,
+    "h": 220,
+    "kb": 64.7
+  },
+  "laptop": {
+    "file": "assets/sprites/laptop.png",
+    "w": 220,
+    "h": 188,
+    "kb": 58.4
+  },
+  "film_camera": {
+    "file": "assets/sprites/film_camera.png",
+    "w": 220,
+    "h": 147,
+    "kb": 61.4
+  },
+  "teddy_bear": {
+    "file": "assets/sprites/teddy_bear.png",
+    "w": 183,
+    "h": 220,
+    "kb": 64.7
+  },
+  "bunny_plush": {
+    "file": "assets/sprites/bunny_plush.png",
+    "w": 198,
+    "h": 220,
+    "kb": 72.2
+  },
+  "throw_pillow": {
+    "file": "assets/sprites/throw_pillow.png",
+    "w": 220,
+    "h": 203,
+    "kb": 59.3
+  },
+  "monstera_plant": {
+    "file": "assets/sprites/monstera_plant.png",
+    "w": 179,
+    "h": 220,
+    "kb": 65.6
+  },
+  "succulent_pot": {
+    "file": "assets/sprites/succulent_pot.png",
+    "w": 175,
+    "h": 220,
+    "kb": 66.5
+  },
+  "scented_candle": {
+    "file": "assets/sprites/scented_candle.png",
+    "w": 159,
+    "h": 220,
+    "kb": 61.0
+  },
+  "mini_speaker": {
+    "file": "assets/sprites/mini_speaker.png",
+    "w": 220,
+    "h": 183,
+    "kb": 73.3
+  },
+  "woven_basket": {
+    "file": "assets/sprites/woven_basket.png",
+    "w": 220,
+    "h": 211,
+    "kb": 93.8
+  },
+  "sleeping_cat": {
+    "file": "assets/sprites/sleeping_cat.png",
+    "w": 220,
+    "h": 142,
+    "kb": 52.6
+  },
+  "sunflower_frame": {
+    "file": "assets/sprites/sunflower_frame.png",
+    "w": 180,
+    "h": 220,
+    "kb": 69.3
+  },
+  "wall_clock": {
+    "file": "assets/sprites/wall_clock.png",
+    "w": 218,
+    "h": 220,
+    "kb": 79.5
+  },
+  "cork_board": {
+    "file": "assets/sprites/cork_board.png",
+    "w": 220,
+    "h": 174,
+    "kb": 65.9
+  },
+  "straw_hat": {
+    "file": "assets/sprites/straw_hat.png",
+    "w": 220,
+    "h": 166,
+    "kb": 57.7
+  },
+  "folded_sweater": {
+    "file": "assets/sprites/folded_sweater.png",
+    "w": 220,
+    "h": 189,
+    "kb": 73.9
+  },
+  "tote_bag": {
+    "file": "assets/sprites/tote_bag.png",
+    "w": 160,
+    "h": 220,
+    "kb": 50.9
+  },
+  "bear_slippers": {
+    "file": "assets/sprites/bear_slippers.png",
+    "w": 213,
+    "h": 208,
+    "kb": 70.1
+  },
+  "lemon_carafe": {
+    "file": "assets/sprites/lemon_carafe.png",
+    "w": 184,
+    "h": 220,
+    "kb": 63.1
+  },
+  "mint_fan": {
+    "file": "assets/sprites/mint_fan.png",
+    "w": 159,
+    "h": 220,
+    "kb": 62.6
+  },
+  "teapot": {
+    "file": "assets/sprites/teapot.png",
+    "w": 210,
+    "h": 220,
+    "kb": 58.4
+  },
+  "teacup_saucer": {
+    "file": "assets/sprites/teacup_saucer.png",
+    "w": 211,
+    "h": 168,
+    "kb": 47.2
+  },
+  "fruit_bowl": {
+    "file": "assets/sprites/fruit_bowl.png",
+    "w": 220,
+    "h": 167,
+    "kb": 64.1
+  },
+  "tulip_vase": {
+    "file": "assets/sprites/tulip_vase.png",
+    "w": 169,
+    "h": 220,
+    "kb": 58.7
+  },
+  "vinyl_player": {
+    "file": "assets/sprites/vinyl_player.png",
+    "w": 220,
+    "h": 139,
+    "kb": 53.5
+  },
+  "retro_radio": {
+    "file": "assets/sprites/retro_radio.png",
+    "w": 220,
+    "h": 179,
+    "kb": 72.0
+  },
+  "knit_blanket": {
+    "file": "assets/sprites/knit_blanket.png",
+    "w": 220,
+    "h": 175,
+    "kb": 66.3
+  },
+  "donut_plate": {
+    "file": "assets/sprites/donut_plate.png",
+    "w": 220,
+    "h": 139,
+    "kb": 54.6
+  },
+  "mushroom_lamp": {
+    "file": "assets/sprites/mushroom_lamp.png",
+    "w": 182,
+    "h": 220,
+    "kb": 48.4
+  }
+}

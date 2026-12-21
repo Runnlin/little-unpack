@@ -1,0 +1,24 @@
+{
+  "description": "暖居拆箱 - 手绘治愈系自由搬家拆箱微信小游戏",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "tools" },
+      { "type": "folder", "value": "assets/raw" },
+      { "type": "file", "value": "index.html" },
+      { "type": "file", "value": "README.md" }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "game",
+  "libVersion": "3.3.0",
+  "appid": "touristappid",
+  "projectname": "cozy-unpacking-minigame",
+  "condition": {}
+}
